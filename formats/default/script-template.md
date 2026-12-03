@@ -1,6 +1,6 @@
 # The Default Script
 
-Template for a narrated long-form video on any topic. Three parts: a short hook, a body of sections that each carry one idea, and a short closing. It sets the structure only. The voice comes from the voice rule in the core `SKILL.md` step 2, and the research comes from the shared research step.
+Template for a narrated long-form video on any topic. Three parts: a short hook, a body of sections that each carry one idea, and a short closing. It sets the structure only. The voice is in `references/voice-profile.md` (friendly and plain), unless the user names another for the run, and the research comes from the shared research step.
 
 **Structure:** `HOOK → BODY (sections 1-N) → CLOSING`
 

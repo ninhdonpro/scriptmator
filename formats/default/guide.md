@@ -9,8 +9,9 @@ This is the default format pack of `scriptmator`. The general steps (brief, rese
 | File | What it is | Used at |
 |---|---|---|
 | `script-template.md` | The structure: hook, body sections, closing, and the checklist | outline, write, check |
+| `references/voice-profile.md` | The voice: friendly, plain words, short sentences, active voice | write, check |
 
-There is no voice profile and no sample set in this pack. The voice comes from the core's voice rule in step 2.
+There is no sample set in this pack. A voice the user names for the run wins over the pack's voice profile.
 
 ## Format steps
 
@@ -18,7 +19,7 @@ There is no voice profile and no sample set in this pack. The voice comes from t
 2. **Format kit.** Resolved in the shared step 2. Read `script-template.md` now.
 3. **Research.** Follow the shared research rules. For each planned section collect three things: the main point, one concrete example or story with a source, and one figure or detail that makes it vivid.
 4. **Outline.** Write the hook idea (which attention device, which number) and one line per section: the main point, the example, the open loop that leads to the next section. Show it and wait for approval, as the shared step requires.
-5. **Write.** Follow the template and the shared writing rules. Keep the hook under 90 words and the closing at 70-100. Write the body section by section.
+5. **Write.** Read `references/voice-profile.md` first. Follow the template and the shared writing rules. Keep the hook under 90 words and the closing at 70-100. Write the body section by section.
 6. **Check and review.** Run the shared review. The reviewer reads `script-template.md` and its checklist.
 7. **Save and report.** Use the shared save and report.
 
