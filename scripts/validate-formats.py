@@ -42,10 +42,10 @@ def check(pack):
 
 
 def main():
-    packs = sorted(p for p in ROOT.iterdir() if p.is_dir()) if ROOT.is_dir() else []
+    packs = sorted(p for p in ROOT.iterdir() if p.is_dir())
     if not packs:
-        print("No format packs installed in", ROOT, "(unzip a pack there to add a format)")
-        return 0
+        print("No format packs found in", ROOT)
+        return 1
     bad = 0
     keys = {}
     for p in packs:

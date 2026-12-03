@@ -40,9 +40,9 @@ video/<slug>/
 
 ## Formats
 
-This repository is the core only. It holds the process and no formats. Each format is a separate pack that you add to `formats/`, so you install only the ones you need. Call a format by key or alias, for example "format: edutainment".
+The core ships with one format, `default`: a general-purpose structure (hook, body sections with open loops, closing) that works for any topic and doubles as the model for your own packs. Every other format is a separate pack that you add to `formats/`, so you install only the ones you need. Call a format by key or alias, for example "format: edutainment". With no format named, `default` is used.
 
-Packs known today:
+Optional packs, distributed separately:
 
 | Key | What it is |
 |---|---|
@@ -57,12 +57,12 @@ Clone the repository into your project's skills folder:
 git clone https://github.com/ninhdonpro/scriptmator.git .claude/skills/scriptmator
 ```
 
-Then unzip at least one format pack into `formats/` (see "Add a format" below). Without a pack, Scriptmator has nothing to write with and will tell you so.
-
 Then ask your agent:
 
 ```
-Write a script. Format: edutainment. Title: The Dirtiest Ways People Got Rich in History
+Write a script. Title: How Compound Interest Really Works
+
+With no format named, Scriptmator uses `default`. To use another format, say so: `Format: edutainment`.
 ```
 
 Scriptmator asks only for what it cannot guess (the topic and the format), then runs the seven steps.
@@ -104,7 +104,8 @@ Personal settings never belong in the shared skill. Keep them in a file inside y
 ```
 SKILL.md              the shared seven-step process
 references/           research, research tools, retention, writing rules, review
-formats/<key>/        one folder per format pack (you add them; none ship here)
+formats/default/      the built-in general-purpose format
+formats/<key>/        one folder per extra format pack you add
 scripts/              validate-formats.py
 local.example.md      template for your own settings
 ```

@@ -39,4 +39,4 @@ Put them in a YAML block at the top of the file. Text after the block is free (a
 
 ## Making a pack
 
-Copy an existing pack, rename the folder, then change `format.md`, the template, the guide, the voice profile and the samples. Run the validator.
+Copy `formats/default` (the shortest pack), rename the folder, then change `format.md`, the template, the guide, the voice profile and the samples. Run the validator.
